@@ -1,0 +1,82 @@
+.home-page-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: #1a1a2e; /* Dark background color */
+    color: #e0e0e0; /* Light text color for contrast */
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.title-section {
+    text-align: center;
+}
+
+.main-title {
+    color: #ffffff; /* White color for the main title */
+    font-size: 3.5rem;
+    margin: 0;
+}
+
+.tagline {
+    color: #8c7ae6; /* A lighter purple for the tagline */
+    font-size: 1.5rem;
+    margin-top: 0.25em;
+    font-weight: normal;
+}
+
+.description {
+    color: #b0b0b0; /* A soft gray for the description */
+    font-size: 1rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.user-card {
+    background-color: #2a2a47; /* Darker card background */
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s ease;
+    width: 150px;
+    border: 1px solid #4a4a6b; /* subtle border to match the card */
+}
+
+.user-card:hover {
+    transform: translateY(-5px);
+}
+
+.icon-placeholder {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.icon-placeholder-text {
+    /* Basic styling for the placeholder text */
+    font-size: 1rem;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.user-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #8c7ae6; /* Purple for the title */
+    margin: 0;
+}
